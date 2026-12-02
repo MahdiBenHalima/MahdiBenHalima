@@ -54,6 +54,7 @@ Through academic projects and four internships, I have gained hands-on experienc
 |---|---|
 | [Agentic AI & RFP Automation](https://github.com/MahdiBenHalima/Agentic-AI-RFP-Automation) | TED API, document intelligence, LangGraph agents, hybrid RAG, evidence auditing, Go/No-Go decision support, tool calling and workflow automation. |
 | [Spring Next-Gen — Hybrid RAG](https://github.com/MahdiBenHalima/Spring-Next-Gen-RAG-AI) | Document processing, BM25, pgvector, CrossEncoder reranking, LLM-based requirements analysis and FastAPI. |
+| [LTE/5G NR — AWS MLOps](https://github.com/MahdiBenHalima/Telecom-LTE-5G-NR-MLOps-AWS) | Radio load forecasting, XGBoost, event-driven SageMaker retraining, champion/challenger evaluation, model governance, rollback, FastAPI, Docker and Terraform. |
 | [Telnet — Palmprint Biometrics](https://github.com/MahdiBenHalima/Telnet-Palmprint-Biometric-AI) | Computer vision, palm ROI extraction, deep feature embeddings and FAISS similarity search. |
 | [Thrombolysis Decision Support](https://github.com/MahdiBenHalima/Systeme-intelligent-aide-decision-thrombolyse-AI) | Clinical research software, statistical analysis, predictive modeling, model evaluation and inference. |
 | [DonAssos — AI](https://github.com/MahdiBenHalima/DonAssos-AI) | Hybrid recommendation, content-based and collaborative filtering, MMR diversification and multilingual NLP. |
@@ -61,7 +62,7 @@ Through academic projects and four internships, I have gained hands-on experienc
 
 ### Additional Projects
 
-- **LTE/5G NR Load Forecasting & AWS MLOps** — Academic project involving radio load prediction, SageMaker training workflows, S3, Docker, Terraform, monitoring and model lifecycle management.
+- [Smart OCR — Bilingual Document Intelligence](https://github.com/MahdiBenHalima/Smart-OCR-Bilingual-Document-Intelligence) — French and Arabic OCR with Tesseract and PaddleOCR, adaptive OpenCV preprocessing, structured field extraction, business validation, human-review flags and FastAPI.
 - [3awedhni — Care Continuity Assistant](https://github.com/MahdiBenHalima/3awedhni) — Experimental healthcare interface featuring multilingual patient assistance, physician instruction workflows and rule-based safety checks; not a clinically validated product.
 - [To-Do List in C](https://github.com/MahdiBenHalima/to_do_liste) — Terminal application demonstrating linked queues, stacks, manual memory management and file persistence.
 
